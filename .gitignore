@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+
+# Flutter
+.dart_tool/
+build/
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
